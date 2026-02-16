@@ -1,10 +1,10 @@
 module github.com/v2fly/v2ray-core/v5
 
-go 1.19
+go 1.22
 
 require (
 	github.com/adrg/xdg v0.4.0
-	github.com/go-chi/chi/v5 v5.0.8
+	github.com/go-chi/chi/v5 v5.2.5
 	github.com/go-chi/render v1.0.2
 	github.com/go-playground/validator/v10 v10.11.2
 	github.com/golang/mock v1.6.0
